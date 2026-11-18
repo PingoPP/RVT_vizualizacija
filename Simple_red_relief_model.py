@@ -74,7 +74,7 @@ def srr(dict_arrays, save_path=None, save_float=False):
     srr_combination = rvt.blend.BlenderCombination()
 
     colors_slrm = [
-        (0.0, (0.0, 0.0, 0.0, 0.0)),   # Low Stop: -7.79 #009EA2  --> svetla modra
+        (0.0, (0.0, 0.0, 0.0, 0.0)),   # Low Stop: -7.79 #009EA2  --> svetla modra                                                        
         (0.50, "#8A8A8A"),  # Middle Stop: -1 
         (1.0, "#FEFFAC")    # High Stop: 8.42 
     ]
@@ -85,6 +85,19 @@ def srr(dict_arrays, save_path=None, save_float=False):
         (1.0, '#B62700')    # High Stop
     ]
     cmap_slope = matcolor.LinearSegmentedColormap.from_list('white_to_red', [(val, col) for val, col in colors_slope])
+
+    #colors_slrm = [
+    #    (0.0, "#0B1D51"),
+    #    (0.50, "#0C3C60"),
+    #    (1.0, "#E6F7FF")
+    #]
+    #cmap_slrm = matcolor.LinearSegmentedColormap.from_list('blue_to_black',[(val, col) for val, col in colors_slrm])
+
+    #colors_slope = [
+    #    (0.0, "#FFFFFF"),
+    #    (1.0, "#0B2A5C")
+    #]
+    #cmap_slope = matcolor.LinearSegmentedColormap.from_list('pruple_to_yellow', [(val, col) for val, col in colors_slope])
 
     srr_combination.create_layer(
         vis_method='Slope',
