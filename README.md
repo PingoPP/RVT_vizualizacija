@@ -64,3 +64,9 @@ Vizualizacija SRRM na območju gradišča Britih pri Zagrajcu.
 <figure>
   <img width="900" alt="SRRM" src="https://github.com/user-attachments/assets/d91a74a2-a4dd-46b6-9ab6-5bf03aba48a3" />
 </figure>
+
+### Simple Red Relief Mode (blue version) - Pivola  
+
+<figure>
+  <img width="900" alt="SRRM (v. blue)" src="https://github.com/user-attachments/assets/168bd0ea-5a4f-4403-9088-02d47977d93d" />
+</figure>
