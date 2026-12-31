@@ -79,12 +79,15 @@ def rasterio_save(arr, profile, save_path, nodata=None):
         else:
             dst.writer(arr) 
 
+#following the research by Corbo 2025, LiDAR data visualization techniques for archaeological research. The case study of medieval site of Torre Palazzo (Benevento, Italy),
+#a discrpeancy in the numerical data can be obsereved on p. 82-83. 
+
 def vat_general(dict_arrays, save_path=None, save_float=False):
     vat_combination_general=rvt.blend.BlenderCombination()
     vat_combination_general.create_layer(
         vis_method='Sky View Factor',
         normalization='Value',
-        minimum=0.7,
+        minimum=0.7, #Corbo 2025, 0.6
         maximum=1.0,
         blend_mode='Multiply',
         opacity=25,
@@ -93,8 +96,8 @@ def vat_general(dict_arrays, save_path=None, save_float=False):
     vat_combination_general.create_layer(
         vis_method='Positive Openness',
         normalization='Value',
-        minimum=68,
-        maximum=93,
+        minimum=68, #Corbo 2025, 70
+        maximum=93, #Corbo 2025, 95
         blend_mode='Overlay',
         opacity=50,
         image=dict_arrays['opns_1'].squeeze()
@@ -103,7 +106,7 @@ def vat_general(dict_arrays, save_path=None, save_float=False):
         vis_method='Slope gradient',
         normalization='Value',
         minimum=0,
-        maximum=50,
+        maximum=50, #Corbo 2025, 60 (on steep terrain)
         blend_mode='Luminosity',
         opacity=50,
         image=dict_arrays['slp_1'].squeeze()
