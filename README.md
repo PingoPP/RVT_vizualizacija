@@ -35,12 +35,19 @@ Na primeru območja Pivole so z uporabo vizualizacije e4MSTP vidne gomile.
   <img width="900" alt="Vizualizacija e4MSTP na območju Pivole, kjer so vidne gomile" src="https://github.com/user-attachments/assets/a8f01ce2-f76a-4f3d-b5ed-e95629a3d32d">
 </figure>
 
-### VAT General – območje Zagrajca
+### VAT General – območje Cvinger pri Dolenjskih Toplicah
 
-Vizualizacija VAT General na območju gradišča Britih pri Zagrajcu.
+Vizualizacija VAT General na območju Cvinger pri Dolenjskih Toplicah.
 
 <figure>
-  <img width="900" alt="Vizualizacija VAT General na območju gradišča Britih pri Zagrajcu" src="https://github.com/user-attachments/assets/5d388aaf-a53e-47db-9314-f3882e9b6a4d">
+  <img width="1880" height="970" alt="image" src="https://github.com/user-attachments/assets/d8c7f442-54d1-4ba0-833e-f395c2dffa88" /><br/>
+  Vizualizacija po Kokalju
+</figure>
+
+<figure>
+  <img width="1884" height="984" alt="image" src="https://github.com/user-attachments/assets/1ae68f2b-d69f-425a-ae83-3a96a6457eb0" /><br/>
+  Vizualizacija po Corbo
+  
 </figure>
 
 ### Prismatic Openness - območje Pivole
