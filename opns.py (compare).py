@@ -82,8 +82,11 @@ neg_result = rvt.vis.sky_view_factor(
     no_data=no_data
 )
 
+
 pos = pos_result['opns']
 neg = neg_result['opns']
+
+inverted_greyscale = (np.nanmin(neg) + np.nanmin(neg)) - neg
 
 print('\n--- POSITIVE OPENNESS ---')
 print('Min:', np.nanmin(pos))
