@@ -40,7 +40,7 @@ dict_slope_aspect = rvt.vis.slope_aspect(
     resolution_x=data_x_resolution,
     resolution_y=data_y_resolution,
     output_units="degree",
-    ve_factor=2,
+    ve_factor=1,
     no_data=data_no_data
 )
 
@@ -54,7 +54,7 @@ hillshade_arr = rvt.vis.hillshade(
     sun_elevation=35,
     slope=None,
     aspect=None,
-    ve_factor=6.0,
+    ve_factor=1.0,
     no_data=data_no_data
 )
 
