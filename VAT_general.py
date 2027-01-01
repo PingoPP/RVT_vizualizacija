@@ -156,7 +156,7 @@ vat = vat_general(dict_arrays, save_path=output_path, save_float=True)
 
 
 -----------------------------------------------------------------------------------------------
-From Hillshade to Multidirectional Hillshade
+#From Hillshade to Multidirectional Hillshade
 -----------------------------------------------------------------------------------------------
 
 import rvt.default
