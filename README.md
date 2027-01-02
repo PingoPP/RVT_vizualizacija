@@ -50,6 +50,10 @@ Vizualizacija VAT General na območju Cvinger pri Dolenjskih Toplicah.
 
 <figure>
   <img width="1956" height="1046" alt="image" src="https://github.com/user-attachments/assets/b12d587a-e421-41d6-82b9-14899a00cd8b" />
+
+  <img width="1964" height="1038" alt="image" src="https://github.com/user-attachments/assets/cb56524a-4c6d-4eee-bf29-3a6a44d31855" />
+  Histogram - linear stretched : mode: percent ; 65-100
+  
   VAT na osnovi multidirectional hillshade
 </figure>
   
